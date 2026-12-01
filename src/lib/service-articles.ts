@@ -29,6 +29,42 @@ const maintenanceGuide = {
 
 export const serviceArticles: Article[] = [
   {
+    slug: "rental-apartment-refresh-between-tenancies-dubai",
+    publishedAt: "2026-11-30",
+    title: "What to agree before refreshing a rental apartment between tenancies",
+    category: "Rental property refresh",
+    image: "kitchen-natural",
+    imageAlt: "Apartment kitchen with a breakfast counter and storage cabinetry",
+    excerpt: "Plan apartment painting and small repairs between Dubai tenancies. Agree room by room what gets touched up, repaired or changed before the next handover.",
+    serviceSlugs: [
+      "quick-transformations",
+      "painting"
+    ],
+    relatedLink: {
+      intro: "If the refresh includes a feature wall or a different finish, compare an actual sample in the flat with",
+      href: "https://decopaint.ae/free-samples",
+      label: "DecoPaint’s sample review"
+    },
+    sections: [
+      [
+        "Walk the empty flat before agreeing the scope",
+        "Start apartment painting and repairs between tenancies with a room-by-room walk-through. Take a wide photo and a close-up of each issue. In a bedroom, a rubbed corner may only need local attention. A visible patch of a different sheen across the wall may make painting the complete wall a better choice."
+      ],
+      [
+        "Separate painting, minor repairs and hardware",
+        "Write three short lists. For paint, name the walls, doors or trim and the proposed finish. For repairs, name the loose hinge, sticking drawer or open seal that needs attention. For hardware, record what can be tightened and what will be replaced. Ask the team to show what needs a diagnosis if a stain or fault keeps returning."
+      ],
+      [
+        "Plan access and work backwards from the keys",
+        "Confirm the first access slot, lift booking if required, and when the water and power will be available. Put repair work before finishing, and reserve time for cleanup and a joint check before handover. If the deadline is close, agree what comes first and what the team should price separately."
+      ],
+      [
+        "Make the handover walk-through easy",
+        "Use the same photos and room list at the end. Check finish consistency under the normal room lights, operate the items that were repaired and record any outstanding work with an owner and date. Keep the paint references and matching hardware details with your handover notes."
+      ]
+    ]
+  },
+  {
     slug: "villa-handover-maintenance-asset-register-dubai",
     publishedAt: "2026-11-28",
     title: "How to turn a villa handover pack into a maintenance asset register",
