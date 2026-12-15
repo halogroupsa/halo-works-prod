@@ -353,9 +353,21 @@ export function EnquirySection({ service = "" }: { service?: string }) {
 export function BlogSection({
   serviceSlug,
   id,
-}: { serviceSlug: string; id: string }) {
+  excludeSlug,
+  label = "Planning your project",
+  title = "Related guides",
+}: {
+  serviceSlug: string;
+  id: string;
+  excludeSlug?: string;
+  label?: string;
+  title?: string;
+}) {
   const guides = articles
-    .filter(({ serviceSlugs }) => serviceSlugs.includes(serviceSlug))
+    .filter(
+      ({ slug, serviceSlugs }) =>
+        slug !== excludeSlug && serviceSlugs.includes(serviceSlug),
+    )
     .sort(
       (a, b) =>
         Number(b.serviceSlugs[0] === serviceSlug) -
@@ -366,8 +378,8 @@ export function BlogSection({
     <section className="section-surface section-pad" id={id}>
       <div className="wrap">
         <SectionHeading
-          label="Planning your project"
-          title="Related guides"
+          label={label}
+          title={title}
           href="/blog/"
           link="All guides"
         />

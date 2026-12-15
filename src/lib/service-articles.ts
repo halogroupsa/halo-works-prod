@@ -1,5 +1,7 @@
 import { haloWorksBudgetBand } from "./project-budget";
 
+export const blogAuthor = "Ansar";
+
 export type Article = {
   slug: string;
   title: string;
@@ -7,6 +9,8 @@ export type Article = {
   image: string;
   imageAlt?: string;
   publishedAt?: string;
+  updatedAt?: string;
+  author?: string;
   excerpt: string;
   sections: readonly (readonly [heading: string, body: string])[];
   serviceSlugs: readonly [primary: string, ...related: string[]];
@@ -28,6 +32,176 @@ const maintenanceGuide = {
 };
 
 export const serviceArticles: Article[] = [
+  {
+    slug: "villa-renovation-timeline-dubai",
+    publishedAt: "2026-12-15",
+    title: "How long does a villa renovation take in Dubai?",
+    category: "Renovation",
+    image: "article-renovation",
+    excerpt: "A Dubai villa renovation timeline depends less on the trades than on surveys, community approval, long-lead orders and handover. Map those stages before you agree dates.",
+    serviceSlugs: ["villa-renovation", "home-renovation", "project-delivery"],
+    sources: [communityRules],
+    sections: [
+      [
+        "Count the weeks before anyone is on site",
+        "Most owners ask how long the building work will take. The part that catches people out is everything before it: the survey, layout options, revised drawings, quotes you can actually compare and the time it takes the family to agree. On a villa where walls move, a kitchen opens up or bathrooms are relocated, this stage can easily take as long as the site work. Put it on the programme as its own line rather than hoping it happens in the background.",
+      ],
+      [
+        "Find out early whether your changes need approval",
+        "Repainting and replacing finishes like for like is very different from removing a wall, changing the facade, adding a pergola or building a pool. Changes like those usually need drawings and a no-objection certificate from the master developer or community team, and sometimes an authority permit as well. Emaar, for example, publishes its own home modification rules. Ask which route applies to your plot before the design is final, because the review time sits directly on the critical path.",
+      ],
+      [
+        "Order long-lead items before the strip-out starts",
+        "Kitchens, wardrobes, stone worktops, internal doors and imported sanitaryware are often what holds a villa open for weeks. Joinery usually goes into production only after the site is measured with new walls and ceilings in place, so there is a real gap between measurement and installation. Sign off the selections, samples and hardware before demolition, so the factory work runs alongside the site work rather than after it.",
+      ],
+      [
+        "Sequence the trades, then check the calendar",
+        "A typical order runs from protection and strip-out to first-fix plumbing and electrics, walls and ceilings, waterproofing and tiling, second fix, joinery and painting. Each step waits for the one before. Then look at the calendar: community working hours, Ramadan hours and the summer midday break on outdoor work all change how much gets done in a day. A garden, roof or pool scope feels that far more than an indoor bathroom.",
+      ],
+      [
+        "Leave real time for snagging and handover",
+        "The last ten percent takes longer than people expect. Plan a joint walk-through, time for the fixes, a proper clean and a document handover with warranties and manuals before the movers arrive. As a rough guide, a paint, floor and lighting refresh is usually measured in weeks, while a full villa renovation with layout changes and approvals is a matter of months. Ask your contractor for a programme that names each stage, its owner and its dependency, and an update every week.",
+      ],
+    ],
+  },
+  {
+    slug: "renovating-in-dubai-summer-midday-break",
+    publishedAt: "2026-12-15",
+    title: "Renovating in a Dubai summer? Plan around the midday break and the heat",
+    category: "Renovation",
+    image: "landscaping-courtyard",
+    imageAlt: "Paved courtyard with seating and planted borders",
+    excerpt: "How the 15 June to 15 September midday break, heat-sensitive materials and an empty home change a Dubai summer renovation, and what to agree before you travel.",
+    serviceSlugs: ["villa-renovation", "apartment-renovation", "landscaping", "painting"],
+    sources: [{
+      label: "MOHRE midday break announcement (2025 season)",
+      href: "https://mohre.gov.ae/en/media-center/news/3/6/2025/mohre-to-implement-midday-break-for-the-21st-consecutive-year-from-15-june-to-15-september-2025",
+    }],
+    sections: [
+      [
+        "Know what the midday break actually stops",
+        "Every year from 15 June to 15 September, the Ministry of Human Resources and Emiratisation bans work under direct sunlight and in open-air spaces between 12:30 and 3pm. Work inside an air-conditioned room is not the target. Gardens, roofs, facades, pools, terraces and loading are. So a villa job that is mostly indoors loses far less time than a landscaping or pool scope. Ask your contractor which parts of your project are outdoors and how they will reschedule them.",
+      ],
+      [
+        "Check the community's working hours too",
+        "The obvious answer is to start earlier, but many buildings and communities set their own permitted hours and windows for noisy work. If the crew cannot start before eight and must stop outdoor work at half past twelve, the outdoor day is short. Ask building management for the summer working hours in writing, and plan the noisy demolition and outdoor work around both sets of rules.",
+      ],
+      [
+        "Treat heat as a materials question",
+        "Tile adhesives, grout, paint, sealants and microcement all have application temperatures on their data sheets. A closed villa with the air conditioning switched off can be far hotter than that, and a terrace tile in direct sun is hotter still. Agree that cooling runs in the rooms where finishes are being applied, and that materials are stored indoors rather than in a van or on a balcony. For the main finish, ask the applicator what conditions the manufacturer specifies.",
+      ],
+      [
+        "Use the quiet months, but lock in decisions early",
+        "Many families travel over the summer, which makes it a practical time to work in an empty home with no one living around the dust. Suppliers and site teams take leave too, though. Confirm the kitchen, joinery, stone and sanitaryware selections before you fly, and make sure long-lead orders have been placed rather than just quoted.",
+      ],
+      [
+        "Agree how the project runs while you're away",
+        "Name one person who can approve a change, and agree a spending limit for decisions that cannot wait. Ask for photo updates on a fixed day each week. Leave access passes, the building's rules and a contact for the security desk. Before you return, book a walk-through and a clean. If you are briefing Halo Works, send your travel dates and the rooms that must be ready when you are back.",
+      ],
+    ],
+  },
+  {
+    slug: "microcement-or-tiles-bathroom-dubai",
+    publishedAt: "2026-12-15",
+    title: "Microcement or tiles for a Dubai bathroom? How to choose",
+    category: "Bathroom renovation",
+    image: "project-references/jumeirah-living-double-vanity",
+    imageAlt: "Microcement double vanity with twin vessel basins and shaped mirrors at Jumeirah Living WTC",
+    excerpt: "Compare microcement and tiles for a Dubai bathroom: the surface underneath, waterproofing, shower floors, cleaning and repairs, before you choose a finish from photos.",
+    serviceSlugs: ["bathroom-renovation", "flooring-finishes"],
+    relatedLink: {
+      intro: "To see how a continuous microcement vanity was detailed, look at",
+      href: "/project/jumeirah-living-microcement-vanity/",
+      label: "our Jumeirah Living WTC bathroom",
+    },
+    sections: [
+      [
+        "Start with what is underneath",
+        "Microcement is a hand-applied coating only a few millimetres thick, so it follows the surface beneath it. That is why it can sometimes go straight over existing tiles and save a messy strip-out. It is also why loose or hollow tiles, cracks and movement tend to show through later. Ask the applicator to tap-test the old surface and to write down what preparation, mesh and primer the price includes. Tiles are a little more forgiving of an uneven wall, but they still need a sound base.",
+      ],
+      [
+        "Waterproofing is a separate decision",
+        "Neither the tile nor the coating should be your only protection against water. The shower area and the floor need a waterproofing membrane under either finish, carefully detailed at the drain, corners, niches and pipe entries. Ask which product does the waterproofing and whether it will be tested before the finish goes on. Once the surface is finished, nobody can check it.",
+      ],
+      [
+        "Think about the shower floor",
+        "A seamless floor looks calm, but the water still has to run to the drain. The falls are formed in the screed underneath, not in the coating, so they need to be right first. Ask about a slip-resistant finish for wet areas. Smaller tiles give more grip underfoot because of the grout lines, while large-format tiles mean fewer joints but need flatter floors and more careful falls.",
+      ],
+      [
+        "Compare cleaning and repairs, not just looks",
+        "A cracked tile can be swapped if you keep a few spares, though grout needs cleaning and occasional resealing. Microcement has no grout lines and cleans with pH-neutral products, but a local repair is hard to make invisible, so damage often means recoating a whole wall or panel. Decide where towel rails, hooks and glass fixings go before the final seal, because drilling later creates a weak point. It is also worth seeing how a dark matt sample looks after Dubai tap water has dried on it.",
+      ],
+      [
+        "Mixing the two is common",
+        "Many Dubai bathrooms combine both: microcement on the vanity and walls, tiles on the shower floor, or the reverse. That works well when the junctions are planned with trims and continuous waterproofing. Ask for a sample board in your own bathroom light, and agree the order of work with the vanity and glass installers so nobody damages a finished surface.",
+      ],
+    ],
+  },
+  {
+    slug: "fitted-wardrobe-board-materials-dubai",
+    publishedAt: "2026-12-15",
+    title: "What should a fitted wardrobe in Dubai be made of?",
+    category: "Joinery",
+    image: "project-references/jumeirah-park-fitted-bedroom-wardrobe",
+    imageAlt: "Full-height fitted wardrobes with long handles in a Jumeirah Park bedroom",
+    excerpt: "MDF, moisture-resistant MDF, plywood or particleboard? What the carcass, doors and edges of a fitted wardrobe are made from, and what to ask before you sign a joinery quote.",
+    serviceSlugs: ["wardrobes-cabinets", "bespoke-joinery"],
+    sections: [
+      [
+        "Separate the carcass from the doors",
+        "A quote line that says MDF wardrobe tells you very little. The carcass, meaning the sides, shelves and back, is often a different board from the doors, and each can have a different finish. Ask for the board type, thickness and finish of every part: laminate, melamine, lacquer or veneer. Two wardrobes that look the same in a render can be built very differently.",
+      ],
+      [
+        "Know the boards you are likely to be offered",
+        "Standard MDF is smooth and machines cleanly, which makes it a good base for painted or lacquered doors, but it swells if water gets into a raw edge. Moisture-resistant MDF, often sold as MR or HMR board, copes better with humidity but is not waterproof. Plywood holds screws well and stays stable, though quality varies widely by grade. Melamine-faced particleboard is an economical carcass material, with weaker screw holding at the edges.",
+      ],
+      [
+        "Find the places where humidity really matters",
+        "Most Dubai bedrooms are air-conditioned, so the risk is usually local rather than everywhere. Watch for a wardrobe that backs onto a bathroom wall or an outside wall, a unit near an AC with condensate lines, and villas closed up over the summer with the cooling switched off. Specify moisture-resistant board and sealed edges in those spots, and ask whether the back panel will have a small ventilation gap from the wall.",
+      ],
+      [
+        "Edges and hardware decide how long it lasts",
+        "Edge banding is what seals the board, so ask for every exposed edge to be banded, including the hidden ones near the floor. Ask for the hinge and drawer runner brands, the load rating of the runners and how the doors are adjusted after installation. Very tall doors can bow over time, so ask how the joiner will keep them straight or whether they should be split.",
+      ],
+      [
+        "Put it all in writing",
+        "Ask the joiner to list the board for each component, the edge banding, the hardware make and what the warranty covers. This makes it far easier to compare two quotes like for like and to know what to expect five years from now. If you are briefing Halo Works, send photos of the wall, the room's position in the home and what you plan to store.",
+      ],
+    ],
+  },
+  {
+    slug: "office-fit-out-timeline-dubai-lease-to-move-in",
+    publishedAt: "2026-12-15",
+    title: "Office fit-out in Dubai: working back from move-in day",
+    category: "Commercial fit-out",
+    image: "project-references/office-navy-reception",
+    imageAlt: "Navy reception counter and timber slat walls in an office waiting area",
+    excerpt: "Plan a Dubai office fit-out from lease signing to the first working day: the rent-free period, landlord and authority approvals, long-lead furniture, IT and handover.",
+    serviceSlugs: ["office-fit-out", "interior-fit-out", "project-delivery"],
+    sources: [fitOutPermit],
+    sections: [
+      [
+        "Start with the date that cannot move",
+        "Every office move has one fixed date: the old lease ends, a team starts or a client visit is booked. Work back from it before you sign the new lease, because the rent-free fit-out period is usually negotiated at that point. A period agreed without a realistic programme often ends with rent being paid on a building site.",
+      ],
+      [
+        "Ask for the landlord's fit-out guide on day one",
+        "Most commercial buildings have a tenant fit-out manual that sets out the drawings they need, insurance, deposits, working hours and which contractors may touch the fire alarm or sprinkler systems. Then confirm the authority route, which depends on the location: Dubai Municipality, a free zone or another authority. Where the Dubai Development Authority is responsible, it runs a fit-out permit service. Design and approvals have to happen before the site work, so they belong at the front of the programme.",
+      ],
+      [
+        "Order what takes the longest first",
+        "Workstations, glass partitions, meeting pods, AV equipment and custom joinery can have long lead times. So can changes that the building's nominated contractors must carry out. Finalise the layout and specification early enough to place those orders while approvals are under review, rather than after.",
+      ],
+      [
+        "Treat IT and the move as their own project",
+        "New internet lines, the comms room, data cabling and access control all need to be ready before the ceilings close. Book the provider early and get the cabling done during first fix. Plan the move itself, usually a weekend, with a list of who sits where, labelled crates and a person testing printers, screens and logins before Monday morning.",
+      ],
+      [
+        "Leave a buffer for inspections and snagging",
+        "Landlord and authority inspections, completion documents and snagging all come at the end, when time feels shortest. Build a buffer between practical completion and the move date. If you are briefing Halo Works, send the lease dates, the landlord's fit-out manual and your headcount plan so the programme starts from the facts.",
+      ],
+    ],
+  },
   {
     slug: "rental-apartment-refresh-between-tenancies-dubai",
     publishedAt: "2026-11-30",

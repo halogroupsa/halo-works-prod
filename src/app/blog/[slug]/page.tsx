@@ -3,9 +3,10 @@ import { pageMetadata, absoluteUrl } from "@/lib/seo";
 import { JsonLd } from "@/components/seo";
 import { notFound } from "next/navigation";
 import { articles, services } from "@/lib/site-content";
+import { blogAuthor } from "@/lib/service-articles";
 import { Icon } from "@/components/icons";
 import { Label } from "@/components/ui";
-import { ClosingCTA } from "@/components/site-sections";
+import { BlogSection, ClosingCTA } from "@/components/site-sections";
 import Link from "next/link";
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -29,6 +30,7 @@ export default async function Article({
   const { slug } = await params;
   const a = articles.find((a) => a.slug === slug);
   if (!a) notFound();
+  const author = a.author ?? blogAuthor;
   const [serviceSlug] = a.serviceSlugs;
   const serviceName = serviceSlug === "landscaping"
     ? "Landscaping & outdoor living"
@@ -42,13 +44,14 @@ export default async function Article({
           headline: a.title,
           description: a.excerpt,
           ...(a.publishedAt ? { datePublished: a.publishedAt } : {}),
+          ...(a.updatedAt ?? a.publishedAt
+            ? { dateModified: a.updatedAt ?? a.publishedAt }
+            : {}),
+          inLanguage: "en-AE",
+          articleSection: a.category,
           image: absoluteUrl(`/images/${a.image}.webp`),
           mainEntityOfPage: absoluteUrl(`/blog/${slug}/`),
-          author: {
-            "@type": "Organization",
-            name: "Halo Works",
-            url: absoluteUrl("/about/"),
-          },
+          author: { "@type": "Person", name: author },
           publisher: { "@id": absoluteUrl("/#organization") },
         }}
       />
@@ -77,9 +80,15 @@ export default async function Article({
           </nav>
         </aside>
         <article className="article-body">
-          {a.publishedAt && (
-            <p><time dateTime={a.publishedAt}>{new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(a.publishedAt))}</time></p>
-          )}
+          <p className="article-byline">
+            By <span>{author}</span>
+            {a.publishedAt && (
+              <>
+                {" · "}
+                <time dateTime={a.publishedAt}>{new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(a.publishedAt))}</time>
+              </>
+            )}
+          </p>
           {a.sections.map(([h, p], i) => (
             <section key={h} id={`note-${i + 1}`} data-reveal>
               <Label>0{i + 1}</Label>
@@ -110,6 +119,13 @@ export default async function Article({
           </Link>
         </article>
       </div>
+      <BlogSection
+        serviceSlug={serviceSlug}
+        excludeSlug={slug}
+        id="related-guides"
+        label="Keep planning"
+        title="More guides on this topic"
+      />
       <ClosingCTA />
     </>
   );
