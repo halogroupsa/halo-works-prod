@@ -1,3 +1,8 @@
+import {
+  haloInteriorsBudgetBand,
+  haloWorksBudgetBand,
+  priceVariesNote,
+} from "./project-budget";
 import { serviceArticles, type Article } from "./service-articles";
 
 export const company = {
@@ -14,8 +19,8 @@ export const services = [
     category: "Residential",
     image: "living-natural",
     intro:
-      "Villa and apartment renovation in Dubai, from a kitchen or bathroom upgrade to a coordinated home refurbishment. We define the work around your property, priorities and budget.",
-    text: "Our home renovation services in Dubai cover selected rooms and wider villa or apartment refurbishment. Kitchen renovation, bathroom renovation, finishes and fitted storage are shaped around one agreed scope. Existing conditions, access and occupied rooms are considered before the quotation and programme are confirmed.",
+      "Budget home renovation in Dubai, from one kitchen or bathroom to a coordinated refresh of several rooms. We define the work around your property, priorities and budget.",
+    text: "Our home renovation services in Dubai cover selected rooms and wider refurbishment. Kitchen renovation, bathroom renovation, finishes and fitted storage are shaped around one agreed scope. Existing conditions, access and occupied rooms are considered before the quotation and programme are confirmed.",
     features: [
       [
         "Living, with intention",
@@ -66,8 +71,8 @@ export const services = [
     category: "Workplaces",
     image: "workplace-natural",
     intro:
-      "Office fit-out and office refurbishment in Dubai, planned around your team, brand and operations. Layouts, specialist works and handover are brought into one coordinated scope.",
-    text: "Halo Works is an office fit-out company in Dubai for new workplaces and the refurbishment of existing offices. Planning starts with your team, floor area and move-in priorities, then connects partitions, ceilings, joinery, data and HVAC. Scope, exclusions and programme assumptions are set out for your quotation.",
+      "Office refresh and refurbishment in Dubai for small and occupied workplaces, planned around your team, brand and operations. Layouts, specialist works and handover are brought into one coordinated scope.",
+    text: "Halo Works refreshes existing offices and prepares small new workplaces. Planning starts with your team, floor area and move-in priorities, then connects partitions, ceilings, joinery, data and HVAC. Scope, exclusions and programme assumptions are set out for your quotation.",
     features: [
       [
         "Workplace planning",
@@ -92,7 +97,7 @@ export const services = [
     category: "Hospitality",
     image: "hospitality-natural",
     intro:
-      "Restaurant and café fit-out in Dubai, where customer experience, operational flow and brand identity work together. Guest areas and specialist interfaces are coordinated around your opening plans.",
+      "Café and small restaurant interiors in Dubai, where customer experience, operational flow and brand identity work together. Guest areas and specialist interfaces are coordinated around your opening plans.",
     text: "Restaurants, cafés and dining environments each have their own rhythm. We connect design coordination with fit-out execution, joinery, finishes and the relevant technical services, around the way your guests move and your team works.",
     features: [
       [
@@ -170,8 +175,8 @@ export const services = [
     category: "Coordination",
     image: "process-hero",
     intro:
-      "Commercial fit-out in Dubai with design coordination, technical information, procurement and site delivery in one agreed scope. Specialist responsibilities are clear from the start.",
-    text: "As a commercial fit-out company in Dubai, Halo Works connects specialist designers, engineers, manufacturers and contractors around your premises and brief. Quotations identify the work packages, responsibilities and exclusions, with practical oversight through procurement, site execution and handover.",
+      "How we manage your project in Dubai: design coordination, technical information, procurement and site delivery in one agreed scope. Specialist responsibilities are clear from the start.",
+    text: "Halo Works connects specialist designers, engineers, manufacturers and contractors around your premises and brief. Quotations identify the work packages, responsibilities and exclusions, with practical oversight through procurement, site execution and handover.",
     features: [
       [
         "Design & technical coordination",
@@ -640,7 +645,15 @@ export const articles: Article[] = [
 export const faqs = [
   [
     "What types of projects do you handle?",
-    "Villa and apartment renovations, bespoke joinery and kitchens, office fit-outs, hospitality and commercial interiors, and retail and showroom fit-outs. Each package is defined around your property and requirements.",
+    "Apartment renovations, villa room upgrades, kitchens and fitted joinery, office refreshes, and small shop and café interiors. Each package is defined around your property and requirements.",
+  ],
+  [
+    "How much does a Halo Works project cost?",
+    `Halo Works plans projects in the ${haloWorksBudgetBand} range. ${priceVariesNote}`,
+  ],
+  [
+    "What is the difference between Halo Works and Halo Interiors?",
+    `Halo Works manages smaller, planned upgrades such as apartment renovations, room upgrades and fitted storage. Halo Interiors is our parent company. It handles full villa renovation, luxury homes and commercial fit-out, and projects of ${haloInteriorsBudgetBand}.`,
   ],
   [
     "Can you work with my designer?",
@@ -651,7 +664,7 @@ export const faqs = [
     "Yes. We help establish the applicable authority or community route, such as Dubai Municipality, Dubai Development Authority, Trakhees or the relevant master developer, and coordinate with appointed design and submitting specialists. Required permissions are confirmed for each property and remain subject to the relevant review.",
   ],
   [
-    "How do I request a fit-out or renovation quote in Dubai?",
+    "How do I request a renovation quote in Dubai?",
     "Share your Dubai property location, project type, photographs or drawings, priorities and indicative budget. The scope, existing conditions, materials and specialist requirements determine the cost. We confirm the assessment and quotation steps before you commit.",
   ],
   [
@@ -667,7 +680,7 @@ export const faqs = [
     "Yes. Decorative coatings, microcement, tile and stone installation, feature walls and selected specialist finish systems can form part of the agreed scope.",
   ],
   [
-    "What should I compare between interior fit-out companies in Dubai?",
+    "What should I compare between renovation quotes in Dubai?",
     "Compare quotations against the same scope, materials, inclusions, exclusions and lead times. Confirm who coordinates the designers, specialist contractors, approvals and handover. Halo Works brings these responsibilities into one agreed project scope before you commit.",
   ],
   [

@@ -151,7 +151,9 @@ export default function ProjectBriefForm({
             name="budget"
             value={budget}
             onChange={(event) => setBudget(event.target.value)}
-            aria-describedby={isInteriorsBudget ? id + "-interiors" : undefined}
+            aria-describedby={
+              id + (isInteriorsBudget ? "-interiors" : "-budget-hint")
+            }
           >
             <option value="">To discuss</option>
             <option>Under AED 100,000</option>
@@ -159,6 +161,12 @@ export default function ProjectBriefForm({
             <option>{haloInteriorsBudgetBand}</option>
           </select>
         </label>
+        {!isInteriorsBudget && (
+          <p className="full budget-disclaimer" id={id + "-budget-hint"}>
+            Budget ranges are a guide. The actual price depends on your
+            property, scope and materials.
+          </p>
+        )}
         {isInteriorsBudget && (
           <p className="full" id={id + "-interiors"}>
             Halo Interiors handles projects from AED 300,000.{" "}

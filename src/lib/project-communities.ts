@@ -219,3 +219,24 @@ export const projectCommunities: ProjectCommunity[] = [
     comparableCaseStudy: "arabian-ranches-open-plan-kitchen",
   },
 ];
+
+const haloFallbacks = {
+  Apartments: "/services/apartment-renovation-dubai",
+  "Villas & townhouses": "/services/villa-renovation-dubai",
+  Workplaces: "/commercial/offices",
+} as const;
+const haloSubjects = {
+  Apartments: "Apartment renovation",
+  "Villas & townhouses": "Villa renovation",
+  Workplaces: "Office fit-out",
+} as const;
+
+/** The halo.ae page that owns full renovation or fit-out for this community. */
+export function haloCommunityLink({ name, propertyType, sourcePath }: ProjectCommunity) {
+  const local = sourcePath.startsWith("/projects/");
+  const place = local ? name : "Dubai";
+  return {
+    href: "https://halo.ae" + (local ? sourcePath : haloFallbacks[propertyType]),
+    label: `${haloSubjects[propertyType]} in ${place} by Halo Interiors`,
+  };
+}

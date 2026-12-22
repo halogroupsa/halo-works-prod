@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { services } from "@/lib/site-content";
+import { serviceSearch } from "@/lib/service-search";
 import { serviceScenes } from "@/lib/service-scenes";
 import { pageMetadata } from "@/lib/seo";
 import ServiceDetail from "@/components/service-detail";
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
   const service = services.find((item) => item.slug === slug);
   return service
     ? pageMetadata(
-        service.name + " in Dubai",
+        serviceSearch[slug]?.title ?? service.name + " in Dubai",
         service.intro,
         `/services/${slug}/`,
         serviceScenes[slug][0].image,

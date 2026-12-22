@@ -57,9 +57,9 @@ export default function Footer() {
           <h2>Services</h2>
           <div className="footer-service-links">
             {[
-              ["villa-renovation", "Villa renovation"],
+              ["villa-renovation", "Villa room upgrades"],
               ["apartment-renovation", "Apartment renovation"],
-              ["office-fit-out", "Office fit-out & renovation"],
+              ["office-fit-out", "Office refresh"],
               ["kitchen-renovation", "Kitchen renovation"],
               ["bathroom-renovation", "Bathroom renovation"],
               ["wardrobes-cabinets", "Wardrobes & cabinets"],

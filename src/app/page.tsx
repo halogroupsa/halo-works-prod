@@ -4,6 +4,7 @@ import HeroGallery from "@/components/hero-gallery";
 import HomeDelivery from "@/components/home-delivery";
 import { Icon } from "@/components/icons";
 import { Button, Picture } from "@/components/ui";
+import { haloInteriorsBudgetBand } from "@/lib/project-budget";
 import {
   Commitments,
   EnquirySection,
@@ -12,8 +13,8 @@ import {
 } from "@/components/site-sections";
 
 export const metadata = pageMetadata(
-  "Interior Fit-Out & Renovation in Dubai",
-  "Halo Works plans and manages interior fit-out, renovation, bespoke joinery and focused upgrades for homes and commercial spaces in Dubai.",
+  "Affordable Renovation Company in Dubai",
+  "Halo Works is an affordable renovation company in Dubai for apartments, kitchens, bathrooms, villa rooms and small offices. One agreed scope and a written quote.",
   "/",
   "hero-courtyard",
 );
@@ -23,16 +24,16 @@ export default function Home() {
     <>
       <HeroGallery>
         <div>
-          <p className="eyebrow">Residential & commercial · Dubai</p>
+          <p className="eyebrow">Halo Works · Dubai</p>
           <h1 id="home-title">
-            Interior fit-out
-            <br /> &amp; renovation
+            Affordable home
+            <br /> renovation in Dubai
           </h1>
         </div>
         <div className="hero-stage-action">
           <p>
-            From fitted joinery to a complete refurbishment. We bring specialist
-            teams together and manage the work through handover.
+            Halo Works is a renovation company for apartments, single rooms and
+            small workspaces. One agreed scope, managed through to handover.
           </p>
           <Button href="#enquire">Discuss your project</Button>
         </div>
@@ -53,6 +54,13 @@ export default function Home() {
               See how we work <Icon name="diagonal" size={16} />
             </Link>
           </div>
+          <p className="service-handoff">
+            Planning a full villa or a project of {haloInteriorsBudgetBand}? See{" "}
+            <a href="https://halo.ae/services/villa-renovation-dubai">
+              luxury villa renovation by Halo Interiors
+            </a>
+            , our parent company.
+          </p>
         </div>
       </section>
 

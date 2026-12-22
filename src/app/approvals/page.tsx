@@ -5,8 +5,8 @@ import { pageMetadata } from "@/lib/seo";
 import { EnquirySection, SectionHeading } from "@/components/site-sections";
 import FAQ from "@/components/faq";
 export const metadata = pageMetadata(
-  "Authority & Community Approval Support",
-  "Halo Works brings clients, designers, engineers and submitting specialists together to establish and follow the approval route for each Dubai property.",
+  "How Approvals Fit Into Your Project",
+  "How Halo Works plans NOCs, drawings and inspections around your renovation, and when FitOutPermits.ae handles the authority submission in Dubai.",
   "/approvals/",
   "scope-planning-natural",
 );
@@ -14,9 +14,18 @@ export default function Approvals() {
   return (
     <>
       <PageHero
-        label="Technical & approval support"
-        title="Authority & community approvals"
-        description="We bring you, your designers, engineers and submitting specialists together to prepare information, resolve review comments and follow the approval route that applies to the work."
+        label="Planning your project"
+        title="How approvals fit into your project"
+        description={
+          <>
+            We plan drawings, NOCs and inspections alongside your renovation.
+            For the permit itself, the Halo group’s approvals desk is{" "}
+            <a href="https://fitoutpermits.ae/approvals">
+              FitOutPermits.ae, authority approvals in Dubai
+            </a>
+            .
+          </>
+        }
         image="scope-planning-natural"
         alt="Interior drawings and material specifications"
         path="/approvals/"

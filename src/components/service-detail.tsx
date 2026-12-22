@@ -2,11 +2,13 @@ import Link from "next/link";
 import { haloWorksBudgetBand } from "@/lib/project-budget";
 import { projectReferences } from "@/lib/project-references";
 import { servicePlanning } from "@/lib/service-planning";
+import { serviceSearch } from "@/lib/service-search";
 import { serviceScenes } from "@/lib/service-scenes";
 import { serviceGroups, services, type Service } from "@/lib/site-content";
 import { visibleProjects } from "@/lib/project-visibility";
 import { absoluteUrl } from "@/lib/seo";
 import { JsonLd } from "./seo";
+import BudgetDisclaimer from "./budget-disclaimer";
 import PageHero from "./page-hero";
 import { Icon } from "./icons";
 import ServiceGallery, { type Scene } from "./service-gallery";
@@ -86,6 +88,7 @@ export default function ServiceDetail({
 }) {
   const { slug, name, category, intro, description, scope, note, review } = service;
   const planning = servicePlanning[slug];
+  const { heading, handoff } = serviceSearch[slug] ?? {};
   const path = `/services/${slug}/`;
   const group = serviceGroups.find(({ slugs }) => slugs.includes(slug));
   const related = relatedSlugs ?? group?.slugs.filter((item) => item !== slug).slice(0, 4) ?? [];
@@ -120,7 +123,7 @@ export default function ServiceDetail({
       />
       <PageHero
         label={category + " · Dubai"}
-        title={name}
+        title={heading ?? name}
         description={intro}
         image={cover.image}
         alt={cover.alt}
@@ -217,6 +220,12 @@ export default function ServiceDetail({
           ))}
         </ul>
         <p className="scope-note" data-reveal>{note}</p>
+        {handoff && (
+          <p className="service-handoff" data-reveal>
+            {handoff.intro}{" "}
+            <a href={handoff.href}>{handoff.label}</a>.
+          </p>
+        )}
       </section>
 
       <Commitments points={review ? reviewCommitments : undefined} />
@@ -235,6 +244,7 @@ export default function ServiceDetail({
             <div className="service-budget-range">
               <p className="eyebrow">Halo Works project budget range</p>
               <strong>{haloWorksBudgetBand}</strong>
+              <BudgetDisclaimer />
             </div>
           </div>
           <div className="service-budget-copy">

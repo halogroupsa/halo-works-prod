@@ -35,9 +35,15 @@ export const serviceArticles: Article[] = [
   {
     slug: "villa-renovation-timeline-dubai",
     publishedAt: "2026-12-15",
+    relatedLink: {
+      intro: "Planning to renovate the whole villa? See",
+      href: "https://halo.ae/services/villa-renovation-dubai",
+      label: "luxury villa renovation in Dubai by Halo Interiors",
+    },
     title: "How long does a villa renovation take in Dubai?",
     category: "Renovation",
-    image: "article-renovation",
+    image: "project-references/arabian-ranches-open-plan-kitchen",
+    imageAlt: "Open-plan villa kitchen in Arabian Ranches with a long island and lit display shelving",
     excerpt: "A Dubai villa renovation timeline depends less on the trades than on surveys, community approval, long-lead orders and handover. Map those stages before you agree dates.",
     serviceSlugs: ["villa-renovation", "home-renovation", "project-delivery"],
     sources: [communityRules],
@@ -207,8 +213,8 @@ export const serviceArticles: Article[] = [
     publishedAt: "2026-11-30",
     title: "What to agree before refreshing a rental apartment between tenancies",
     category: "Rental property refresh",
-    image: "kitchen-natural",
-    imageAlt: "Apartment kitchen with a breakfast counter and storage cabinetry",
+    image: "project-references/downtown-taupe-galley",
+    imageAlt: "Taupe galley kitchen in a Downtown Dubai apartment",
     excerpt: "Plan apartment painting and small repairs between Dubai tenancies. Agree room by room what gets touched up, repaired or changed before the next handover.",
     serviceSlugs: [
       "quick-transformations",
@@ -243,8 +249,8 @@ export const serviceArticles: Article[] = [
     publishedAt: "2026-11-28",
     title: "How to turn a villa handover pack into a maintenance asset register",
     category: "Home maintenance",
-    image: "article-materials",
-    imageAlt: "Timber, stone and fabric samples arranged on a table",
+    image: "journal-studio",
+    imageAlt: "Desk with floor plans, notebooks and reference files",
     excerpt: "Turn a Dubai villa handover pack into a room-by-room list of equipment, service dates, warranties and contacts that you can use when something needs attention.",
     serviceSlugs: ["annual-maintenance", "project-delivery"],
     sources: [{ label: "Emaar Community Management’s example of handover pack contents", href: "https://www.ecm.ae/wp-content/uploads/2024/11/Property-Maintenance.pdf" }],
@@ -306,7 +312,8 @@ export const serviceArticles: Article[] = [
     publishedAt: "2026-11-26",
     title: "Planning fit-out work around a tenant who needs to stay operational",
     category: "Commercial fit-out",
-    image: "workplace",
+    image: "workplace-natural",
+    imageAlt: "Office reception with a timber desk beside a glazed meeting room",
     excerpt: "Plan an occupied commercial fit-out in Dubai with agreed tenant access, shutdown windows and a clear process for reopening each area.",
     serviceSlugs: ["interior-fit-out", "office-fit-out", "project-delivery"],
     sources: [{
@@ -341,8 +348,8 @@ export const serviceArticles: Article[] = [
     publishedAt: "2026-11-25",
     title: "Planning a 2027 move-in refresh with only two lift bookings",
     category: "Renovation",
-    image: "scope-protection-natural",
-    imageAlt: "Worker protecting timber flooring before a home refresh",
+    image: "detail-natural",
+    imageAlt: "Freshly finished pale wall with a blue vase on a stone ledge",
     excerpt: "Use two service lift bookings to plan a Dubai apartment refresh, from the contractor’s first load to moving in after the work is ready.",
     serviceSlugs: ["quick-transformations","apartment-renovation","painting"],
     sources: [
@@ -401,6 +408,11 @@ export const serviceArticles: Article[] = [
   {
     slug: "villa-renovation-budget-and-phasing",
     title: "How to set a villa renovation budget room by room",
+    relatedLink: {
+      intro: "For a full villa renovation, compare this with",
+      href: "https://halo.ae/services/villa-renovation-dubai",
+      label: "Halo Interiors’ villa renovation guide and price ranges",
+    },
     category: "Renovation",
     image: "hero-natural",
     imageAlt: "Villa exterior with timber screens, glazed doors and a swimming pool",
@@ -410,7 +422,7 @@ export const serviceArticles: Article[] = [
     sections: [
       [
         "Write down what each room needs",
-        `Halo Works plans projects in the ${haloWorksBudgetBand} range. To see what fits your budget, write down what has to work better in each room, what stays and which finish you would happily change if the numbers come back high. Give repairs, everyday improvements and optional upgrades their own lines so you can discuss trade-offs against a measured scope.`,
+        `Halo Works plans projects in the ${haloWorksBudgetBand} range, and the actual price varies with the property and scope. To see what fits your budget, write down what has to work better in each room, what stays and which finish you would happily change if the numbers come back high. Give repairs, everyday improvements and optional upgrades their own lines so you can discuss trade-offs against a measured scope.`,
       ],
       [
         "Give shared work its own line",

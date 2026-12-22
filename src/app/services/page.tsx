@@ -8,7 +8,7 @@ import { Icon } from "@/components/icons";
 
 export const metadata = pageMetadata(
   "Renovation, Interior Design & Fit-Out Services",
-  "Explore Halo Works services for villa and apartment renovation, workplace fit-out, bespoke joinery, finishes and landscaping in Dubai.",
+  "Explore Halo Works services for apartment renovation, villa room upgrades, office refreshes, fitted joinery, finishes and landscaping in Dubai.",
   "/services/",
   "hero-courtyard",
 );

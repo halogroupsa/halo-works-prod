@@ -7,6 +7,7 @@ import ProjectEnquiryActions from "@/components/project-enquiry-actions";
 import ProjectFilter from "@/components/project-filter";
 import ProjectReferenceCard from "@/components/project-reference-card";
 import { PageIntro } from "@/components/ui";
+import BudgetDisclaimer from "@/components/budget-disclaimer";
 import { haloWorksBudgetBand } from "@/lib/project-budget";
 import { projectReferences } from "@/lib/project-references";
 import {
@@ -44,6 +45,7 @@ export default function Projects() {
           title="Projects"
           description="Explore renovation, fit-out and joinery projects by community. See what to prioritise for your property and budget."
         />
+        <BudgetDisclaimer />
         <div className="project-browse-actions">
           <ProjectEnquiryActions />
           <Link prefetch={false} className="text-link" href="#project-locations-title">

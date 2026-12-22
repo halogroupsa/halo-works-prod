@@ -2,6 +2,7 @@ const widths: Record<string, number> = {
   "hero-courtyard": 1774,
   "retail-boutique": 1024,
   "project-references/office-navy-reception": 1010,
+  "project-references/arabian-ranches-open-plan-kitchen": 986,
 };
 
 const heights: Record<string, number> = {
@@ -24,6 +25,8 @@ const heights: Record<string, number> = {
   "project-references/jumeirah-living-double-vanity": 1152,
   "project-references/jumeirah-park-fitted-bedroom-wardrobe": 1152,
   "project-references/office-navy-reception": 758,
+  "project-references/arabian-ranches-open-plan-kitchen": 740,
+  "project-references/downtown-taupe-galley": 1152,
 };
 
 export function imageDimensions(name: string) {

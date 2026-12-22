@@ -8,7 +8,7 @@ type HeroMedia =
 type Props = HeroMedia & {
   label: string;
   title: React.ReactNode;
-  description: string;
+  description: React.ReactNode;
   path: string;
   crumb: string;
   action?: { href: string; label: string };

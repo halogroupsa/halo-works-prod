@@ -3,6 +3,8 @@ import PageHero from "@/components/page-hero";
 import { pageMetadata } from "@/lib/seo";
 import { EnquirySection, SectionHeading } from "@/components/site-sections";
 import { Icon } from "@/components/icons";
+import BudgetDisclaimer from "@/components/budget-disclaimer";
+import { haloWorksBudgetBand } from "@/lib/project-budget";
 
 const guides = [
   {
@@ -80,6 +82,25 @@ export default function Costs() {
             </li>
           ))}
         </ul>
+      </section>
+      <section className="section-pad service-budget" aria-labelledby="project-range-title">
+        <div className="wrap" data-reveal>
+          <div>
+            <h2 id="project-range-title">How much does a Halo Works project cost?</h2>
+            <div className="service-budget-range">
+              <p className="eyebrow">Halo Works project budget range</p>
+              <strong>{haloWorksBudgetBand}</strong>
+            </div>
+          </div>
+          <div className="service-budget-copy">
+            <BudgetDisclaimer />
+            <p>
+              A rental flat, a family home and a working office can need
+              different finishes, access and approvals for the same rooms. Tell
+              us how the space will be used so the quotation fits it.
+            </p>
+          </div>
+        </div>
       </section>
       <section className="budget-guide-section">
         <div className="wrap section-pad">

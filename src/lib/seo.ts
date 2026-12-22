@@ -49,7 +49,7 @@ export const organization = {
   logo: absoluteUrl("/halo-works-wordmark.webp"),
   image: absoluteUrl("/images/hero-courtyard.webp"),
   description:
-    "Interior fit-out company in Dubai for villa and apartment renovation, office fit-out, bespoke joinery, restaurant and retail interiors, with design and approval coordination.",
+    "Affordable renovation company in Dubai for apartment renovation, room upgrades, flat refreshes, fitted storage and small office, shop and café interiors. Part of the Halo group; Halo Interiors handles villa renovation, luxury homes and full fit-out.",
   email: "info@haloworks.ae",
   telephone: "+971566442008",
   address: {
@@ -58,6 +58,13 @@ export const organization = {
     addressCountry: "AE",
   },
   areaServed: { "@type": "City", name: "Dubai" },
+  sameAs: [
+    "https://www.youtube.com/@haloworksllc",
+    "https://www.instagram.com/haloworksllc/",
+    "https://www.pinterest.com/haloworksuae/",
+    "https://www.tiktok.com/@haloworkllc",
+    "https://www.facebook.com/profile.php?id=61589612106010",
+  ],
   parentOrganization: {
     "@type": "Organization",
     name: "Halo Interiors",

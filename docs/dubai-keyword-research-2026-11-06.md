@@ -1,5 +1,7 @@
 # Halo Works keyword research for Dubai
 
+> **Superseded for page targeting on 22 December 2026.** The search data below is still useful, but do not follow its page recommendations. Halo Interiors (halo.ae) owns the villa renovation, luxury renovation, fit-out company and office fit-out searches. See `seo-fixes-2026-12-22.md` for the current split.
+
 Research date: 6 November 2026
 
 Prioritise fit-out company searches on the homepage, villa and apartment renovation on the renovation page, and joinery company searches on the joinery page. Use office fit-out company wording on the workplace page. This combines Dubai Google Trends signals with Google Ads Keyword Planner search ranges. The company-search phrases have more reported demand than several shorter service phrases. Interior design also has substantial interest, but the website should describe its design coordination role accurately.

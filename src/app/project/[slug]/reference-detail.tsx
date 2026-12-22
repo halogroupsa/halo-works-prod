@@ -6,6 +6,7 @@ import { ReferenceImage, referencePhotoPreview } from "@/components/project-refe
 import ProjectReferencePhotos from "@/components/project-reference-photos";
 import { Breadcrumbs } from "@/components/seo";
 import { PageIntro } from "@/components/ui";
+import BudgetDisclaimer from "@/components/budget-disclaimer";
 import { haloWorksBudgetBand } from "@/lib/project-budget";
 import { projectCommunities } from "@/lib/project-communities";
 import type { ProjectReference } from "@/lib/project-references";
@@ -96,14 +97,11 @@ export default function ReferenceDetail({ project }: { project: ProjectReference
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <p>
-            The final scope and cost depend on the property, the selected
-            finishes and the site assessment.
-          </p>
           <p className="reference-budget">
             <span>Halo Works project budget</span>
             <strong>{haloWorksBudgetBand}</strong>
           </p>
+          <BudgetDisclaimer />
           <ProjectEnquiryActions />
         </section>
       </div>

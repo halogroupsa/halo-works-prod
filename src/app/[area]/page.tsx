@@ -9,7 +9,9 @@ import ProjectReferenceCard from "@/components/project-reference-card";
 import { Icon } from "@/components/icons";
 import { PageIntro } from "@/components/ui";
 import { locationCaseStudies } from "@/lib/location-case-studies";
+import BudgetDisclaimer from "@/components/budget-disclaimer";
 import { haloWorksBudgetBand } from "@/lib/project-budget";
+import { haloCommunityLink } from "@/lib/project-communities";
 import { projectReferences } from "@/lib/project-references";
 import { projectAreas } from "@/lib/project-visibility";
 import { projectAreaPath } from "@/lib/project-paths";
@@ -53,6 +55,8 @@ export default async function ProjectLocation({ params }: Props) {
     locationCaseStudies.find((study) => study.slug === comparable) ??
     projectReferences.find((project) => project.slug === comparable)
   );
+  // halo.ae's community pages carry its renovation rankings, so each page here links to its counterpart.
+  const halo = guide && haloCommunityLink(guide);
   const relatedReference = projectReferences.find(
     (project) => project.slug === guide?.relatedReference && project.area !== area,
   );
@@ -79,6 +83,7 @@ export default async function ProjectLocation({ params }: Props) {
               : "Explore completed projects, with scope, duration and Halo Works’ delivery role."
           }
         />
+        {guide && <BudgetDisclaimer />}
         <ProjectEnquiryActions />
         {featuredStudies.length > 0 ? (
           <LocationCaseStudies studies={featuredStudies} />
@@ -170,6 +175,11 @@ export default async function ProjectLocation({ params }: Props) {
           <Link href="/approvals/" prefetch={false} className="text-link">
             Approvals guide <Icon name="diagonal" size={16} />
           </Link>
+          {halo && (
+            <a href={halo.href} className="text-link">
+              {halo.label} <Icon name="diagonal" size={16} />
+            </a>
+          )}
         </nav>
         <ProjectBudgetNote />
       </section>

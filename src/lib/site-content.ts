@@ -22,7 +22,7 @@ export type Service = {
 const names: Record<string, string> = {
   "home-renovation": "Home renovation",
   "bespoke-joinery": "Bespoke joinery",
-  "office-fit-out": "Office fit-out",
+  "office-fit-out": "Office refresh",
   "hospitality-interiors": "Hospitality interiors",
   "retail-fit-out": "Retail fit-out",
   "interior-design": "Interior design & planning",
@@ -44,7 +44,7 @@ services.push(
     name: "Interior fit-out",
     category: "Fit-out",
     intro:
-      "Prepare an empty or existing space for the way you need it to work. We manage the fit-out scope, specialist appointments, procurement and site delivery.",
+      "Prepare a small unit or part of an existing space for the way you need it to work. We manage the scope, specialist appointments, procurement and site delivery.",
     description:
       "We establish what can be retained, what needs to change and which work packages must fit together. Approved drawings, finishes and technical requirements guide the sequence through installation and handover.",
     scope: [
@@ -66,10 +66,10 @@ services.push(
   },
   {
     slug: "villa-renovation",
-    name: "Villa renovation",
+    name: "Villa room upgrades",
     category: "Residential",
     intro:
-      "Bring the rooms, finishes and everyday details of your villa into one practical renovation plan.",
+      "Kitchen, bathroom, living room and storage upgrades for villas in Dubai, planned room by room around your budget.",
     description:
       "We organise interior improvements around your household and the existing property. From living areas and bedrooms to kitchens, bathrooms and storage, specialist packages follow an agreed scope, budget and work sequence.",
     scope: [
@@ -94,7 +94,7 @@ services.push(
     name: "Apartment renovation",
     category: "Residential",
     intro:
-      "Make better use of your apartment, with improvements planned around the way you live and the building you share.",
+      "Affordable apartment renovation in Dubai, planned around your budget, the way you use the space and the building you share.",
     description:
       "We bring layout decisions, finishes, fitted storage and specialist works together. Building access, deliveries, retained finishes and the relevant management requirements shape the programme before work begins.",
     scope: [
@@ -244,7 +244,7 @@ services.push(
     name: "Quick transformations",
     category: "Focused upgrades",
     intro:
-      "A focused interior upgrade, with the scope and timing made clear before you commit.",
+      "A flat refresh or small renovation in Dubai, with the scope, price and timing made clear before you commit.",
     description:
       "You may need a room refreshed, storage improved or selected finishes renewed. We help define a manageable package and bring the right specialists together, checking access, material availability and the required completion date first.",
     scope: [
