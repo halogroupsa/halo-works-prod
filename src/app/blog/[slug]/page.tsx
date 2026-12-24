@@ -6,6 +6,7 @@ import { articles, services } from "@/lib/site-content";
 import { blogAuthor } from "@/lib/service-articles";
 import { Icon } from "@/components/icons";
 import { Label } from "@/components/ui";
+import { RichText } from "@/components/rich-text";
 import { BlogSection, ClosingCTA } from "@/components/site-sections";
 import Link from "next/link";
 export function generateStaticParams() {
@@ -93,7 +94,7 @@ export default async function Article({
             <section key={h} id={`note-${i + 1}`} data-reveal>
               <Label>0{i + 1}</Label>
               <h2>{h}</h2>
-              <p>{p}</p>
+              <p><RichText text={p} /></p>
             </section>
           ))}
           <div className="article-end">

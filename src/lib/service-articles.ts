@@ -33,6 +33,60 @@ const maintenanceGuide = {
 
 export const serviceArticles: Article[] = [
   {
+    slug: "what-can-a-tenant-change-in-a-rented-dubai-home",
+    publishedAt: "2026-12-24",
+    relatedLink: {
+      intro: "Before you change anything, keep proof of how the home looked on day one with",
+      href: "https://haloinspection.ae/blog/dubai-rental-move-in-condition-record",
+      label: "Halo Property Inspection’s move-in record guide"
+    },
+    title: "What can a tenant change in a rented Dubai home?",
+    category: "Rental property refresh",
+    image: "contact-studio",
+    imageAlt: "Bright sitting room with two green armchairs, a framed print and a tall plant by the windows",
+    excerpt: "Painting, shelves, lights or a new kitchen front: what to ask your Dubai landlord before you start, what to put in writing and which changes are easy to undo.",
+    serviceSlugs: [
+      "quick-transformations",
+      "painting"
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. 26 of 2007 on landlord and tenant relations",
+        href: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html"
+      }
+    ],
+    sections: [
+      [
+        "The short answer: ask first, in writing",
+        "Dubai’s tenancy law says a tenant may not make changes to the property, or carry out restoration or maintenance works, without the landlord’s permission and any licences the authorities require. In practice that covers more than people expect. Painting a wall counts as a change. So does drilling for a shelf. Many landlords are happy to agree, but a yes on the phone is hard to prove two years later, so ask by email and keep the reply. Your own contract may add rules, so read that too. For a dispute, speak to a legal adviser."
+      ],
+      [
+        "Changes that are easy to agree and easy to undo",
+        "Start with anything that leaves no mark. Freestanding wardrobes, rugs, plug-in lamps, curtains on existing tracks and furniture on felt pads usually need no work at all. Next come the small jobs a landlord will often accept: a feature wall in a new colour, replacement cabinet handles, a different light fitting or a few shelves. Offer to put each one back at the end, and say how. Keep the original handles and light fittings in a labelled box, because you will need them on the way out."
+      ],
+      [
+        "Painting: agree the colour and the ending",
+        "Paint is the change with the biggest effect for the money, and the one that causes arguments at move-out. Send the landlord the colour name and the exact walls. Ask one question directly: should I repaint it in the original colour before I leave, or can it stay? Ask for the original paint reference as well, since “white” comes in dozens of shades. If you are moving in soon, [what you can realistically refresh before move-in](/blog/quick-home-refresh-before-move-in/) helps you decide which rooms come first, and [painting preparation](/blog/painting-preparation-and-colour-samples/) explains why the wall matters more than the tin."
+      ],
+      [
+        "Changes that need more than the landlord",
+        "Some work goes beyond a private agreement. Moving or adding a wall, changing the electrical layout, altering plumbing, fixing anything to the facade or touching sprinklers and smoke detectors can need building management, the community developer or an authority to approve it. Even a light gypsum divider is not a quick weekend job. If you are thinking about one, read FitOutPermits’ guide to [permits for renovation and layout changes](https://fitoutpermits.ae/services/renovation-modification-permits) before you ask for a price."
+      ],
+      [
+        "What to put in the email",
+        "Keep it short and specific. List each change by room, attach a photo and a sample or product link, name who will do the work and give the dates. Then add three lines: who pays, whether the item stays or goes when you leave, and what condition the wall or floor should be returned to. Ask the landlord to reply “agreed” to the list. If the building needs a work permit or a contractor’s insurance, include that request at the same time so you are not waiting twice."
+      ],
+      [
+        "Who should pay for what",
+        "There is no single rule for upgrades, so it comes down to what you agree. A useful way to split it is to separate repairs from wishes. A worn worktop, a door that will not close or a failing tap is a maintenance conversation, and your contract should say who covers it. A nicer colour or better lighting is your choice. Some landlords will share the cost of an upgrade that stays, particularly if you are renewing. It is worth asking, with a price in hand."
+      ],
+      [
+        "Leave it easy to hand back",
+        "Take photos before the work, after the work and again on the day you leave. Fill screw holes properly, let the filler dry and paint to a corner rather than leaving a patch. If you are a landlord reading this from the other side, our guide to [refreshing an apartment between tenancies](/blog/rental-apartment-refresh-between-tenancies-dubai/) covers the same handover. When you know what you want to change and have the go-ahead, our [quick transformations](/services/quick-transformations/) team can price a small package with a fixed list of items."
+      ]
+    ]
+  },
+  {
     slug: "villa-renovation-timeline-dubai",
     publishedAt: "2026-12-15",
     relatedLink: {
@@ -539,7 +593,7 @@ export const serviceArticles: Article[] = [
       ],
       [
         "Pick finishes you can check in person",
-        "Ask the supplier to confirm that the quantity and batch you need are available before you build a programme around a sample. Try the paint against the flooring in the actual room. Agree how the contractor will protect the rooms you are keeping and who puts back switches, curtains or fittings taken down for the work.",
+        "Ask the supplier to confirm that the quantity and batch you need are available before you build a programme around a sample. Try the paint against the flooring in the actual room. Agree how the contractor will protect the rooms you are keeping and who puts back switches, curtains or fittings taken down for the work. If you are renting, check [what a tenant can change](/blog/what-can-a-tenant-change-in-a-rented-dubai-home/) before you book anything.",
       ],
       [
         "Have a plan if something is still drying",

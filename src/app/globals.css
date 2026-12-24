@@ -225,6 +225,15 @@ summary:focus-visible {
 .text-link:hover {
   color: var(--accent);
 }
+/* Links inside a blog paragraph. */
+.inline-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.inline-link:hover {
+  color: var(--accent);
+}
 .skip-link {
   position: fixed;
   top: -100px;
